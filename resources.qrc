@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/resources">
+        <file>queen.png</file>
+    </qresource>
+</RCC>

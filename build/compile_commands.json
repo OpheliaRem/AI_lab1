@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/lab1_autogen/mocs_compilation.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/mocs_compilation.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/lab1.dir/lab1_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/main.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/main.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/main.cpp",
+  "output": "CMakeFiles/lab1.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/mainwindow.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/mainwindow.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/mainwindow.cpp",
+  "output": "CMakeFiles/lab1.dir/mainwindow.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/ChessTableConsole.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/ChessTableConsole.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/ChessTableConsole.cpp",
+  "output": "CMakeFiles/lab1.dir/ChessTableConsole.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/ChessTableGui.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/ChessTableGui.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/ChessTableGui.cpp",
+  "output": "CMakeFiles/lab1.dir/ChessTableGui.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/eight_queens_solution.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/eight_queens_solution.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/eight_queens_solution.cpp",
+  "output": "CMakeFiles/lab1.dir/eight_queens_solution.cpp.o"
+},
+{
+  "directory": "/Users/artem/Desktop/uni/ai/lab1/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/Users/artem/Desktop/uni/ai/lab1/build/lab1_autogen/include -isystem /usr/local/lib/QtWidgets.framework/Headers -iframework /usr/local/lib -isystem /usr/local/lib/QtCore.framework/Headers -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -g -std=gnu++17 -fPIC -o CMakeFiles/lab1.dir/qrc_resources.cpp.o -c /Users/artem/Desktop/uni/ai/lab1/build/qrc_resources.cpp",
+  "file": "/Users/artem/Desktop/uni/ai/lab1/build/qrc_resources.cpp",
+  "output": "CMakeFiles/lab1.dir/qrc_resources.cpp.o"
+}
+]

@@ -1,0 +1,5 @@
+/Users/artem/Desktop/uni/ai/lab1/build/CMakeFiles/lab1.dir
+/Users/artem/Desktop/uni/ai/lab1/build/CMakeFiles/edit_cache.dir
+/Users/artem/Desktop/uni/ai/lab1/build/CMakeFiles/rebuild_cache.dir
+/Users/artem/Desktop/uni/ai/lab1/build/CMakeFiles/lab1_autogen_timestamp_deps.dir
+/Users/artem/Desktop/uni/ai/lab1/build/CMakeFiles/lab1_autogen.dir
